@@ -216,6 +216,16 @@ div.past-events-drop.calView:hover {
     margin: 10px 60px 0 0;
     text-align: right;
     display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+}
+.pastYearWrapper {
+  grid-column: span 2;
+}
+
+/* if the last item is in the first column of a row (odd count), center it */
+.pastYearWrapper:last-child:nth-child(odd) {
+  grid-column: 2 / span 2;
 }
 a.past-year {
     color:  rgb(10, 180, 88);
@@ -613,7 +623,10 @@ button:active,
 button:focus {
 outline: none;
 }
-
+.pastEventsList.open {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
 .pastList {
     list-style: none;
   padding: 0;

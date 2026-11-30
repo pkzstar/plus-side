@@ -187,65 +187,30 @@ document.addEventListener('DOMContentLoaded', () => {
       }      
   };
   
-  //past events
-  let pastEvents = document.getElementById("pastEvents");
-  let pastEventsText = document.createElement("p");
-  pastEventsText.innerHTML = "Past Events";
-  pastEventsText.classList.add("pastEventsHeader");
-  pastEvents.appendChild(pastEventsText);
+//past events
+const pastEvents = document.getElementById("pastEvents");
 
-  //2023
-  let pastEvents2023 = document.getElementById("pastEvents")
-  let pastEventsList = document.createElement("div");
-  pastEventsList.classList.add("pastEventsList")
-  pastEvents.appendChild(pastEventsList);
-  let pastEvents2023Wrapper = document.createElement("p");
-  pastEvents2023Wrapper.classList.add("pastYearWrapper")
-  let pastEvents2023Link = document.createElement("a");
-  pastEvents2023Link.href = "../past-events/2023.html";
-  pastEvents2023Wrapper.appendChild(pastEvents2023Link);
-  pastEvents2023Link.innerHTML = "2023";
-  pastEventsList.appendChild(pastEvents2023Wrapper);
-  pastEvents2023Link.classList.add("past-year");
+const pastEventsText = document.createElement("p");
+pastEventsText.innerHTML = "Past Events";
+pastEventsText.classList.add("pastEventsHeader");
+pastEvents.appendChild(pastEventsText);
 
-  //2024
-    let pastEvents2024 = document.getElementById("pastEvents")
-    pastEventsList.classList.add("pastEventsList")
-    pastEvents.appendChild(pastEventsList);
-    let pastEvents2024Wrapper = document.createElement("p");
-    pastEvents2024Wrapper.classList.add("pastYearWrapper")
-    let pastEvents2024Link = document.createElement("a");
-    pastEvents2024Link.href = "../past-events/2024.html";
-    pastEvents2024Wrapper.appendChild(pastEvents2024Link);
-    pastEvents2024Link.innerHTML = "2024";
-    pastEventsList.appendChild(pastEvents2024Wrapper);
-    pastEvents2024Link.classList.add("past-year");
+const pastEventsList = document.createElement("div");
+pastEventsList.classList.add("pastEventsList");
+pastEvents.appendChild(pastEventsList);
 
-  //2025
-    let pastEvents2025 = document.getElementById("pastEvents")
-    pastEventsList.classList.add("pastEventsList")
-    pastEvents.appendChild(pastEventsList);
-    let pastEvents2025Wrapper = document.createElement("p");
-    pastEvents2025Wrapper.classList.add("pastYearWrapper")
-    let pastEvents2025Link = document.createElement("a");
-    pastEvents2025Link.href = "../past-events/2025.html";
-    pastEvents2025Wrapper.appendChild(pastEvents2025Link);
-    pastEvents2025Link.innerHTML = "2025";
-    pastEventsList.appendChild(pastEvents2025Wrapper);
-    pastEvents2025Link.classList.add("past-year");
+[2023, 2024, 2025, 2026,].forEach((year) => {
+  const wrapper = document.createElement("p");
+  wrapper.classList.add("pastYearWrapper");
 
-    //2026
-    let pastEvents2026 = document.getElementById("pastEvents")
-    pastEventsList.classList.add("pastEventsList")
-    pastEvents.appendChild(pastEventsList);
-    let pastEvents2026Wrapper = document.createElement("p");
-    pastEvents2026Wrapper.classList.add("pastYearWrapper")
-    let pastEvents2026Link = document.createElement("a");
-    pastEvents2026Link.href = "../past-events/2026.html";
-    pastEvents2026Wrapper.appendChild(pastEvents2026Link);
-    pastEvents2026Link.innerHTML = "2026";
-    pastEventsList.appendChild(pastEvents2026Wrapper);
-    pastEvents2026Link.classList.add("past-year");
+  const link = document.createElement("a");
+  link.href = `../past-events/${year}.html`;   // still 2023.html, etc.
+  link.textContent = String(year).slice(-2);   // displays 23, 24, 25, 26, 27
+  link.classList.add("past-year");
+
+  wrapper.appendChild(link);
+  pastEventsList.appendChild(wrapper);
+});
 
 
       
