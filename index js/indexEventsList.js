@@ -118,72 +118,6 @@ eventName.appendChild(location);
 const eventsData = [
 
       {
-        name: "Wave Land 2026",
-        date: "11/6/26 - 11/8/26",
-        location: "Preston, VIC, Australia",
-        description: "PLEASE be respectful of the venue as we want to be able to host tournaments again so please show respect to both the staff as well as the public.",
-        imageUrl: "https://images.start.gg/images/tournament/905005/image-b92310b9b0599b4067ec868f195266c6.jpg",
-        link: "https://www.start.gg/tournament/wave-land-2026/details",
-        rankImg: false, 
-        trailer: "",
-        stream: ""
-      },
-      {
-        name: "Tussle Thru Time",
-        date: "11/7/26 - 11/8/26",
-        location: "Normal, Illinois, USA",
-        description: "The Tussle Series Returns, now with TWO DAYS! Singles, Doubles, and more... From the teams at Plus Side, BloNo Smash and CherryNASB, the next installment in the Tussle Series is here...",
-        imageUrl: "https://images.start.gg/images/tournament/900443/image-ec0bb81bd43806b5d548de3a8e25365b.png",
-        link: "https://www.start.gg/tournament/tussle-thru-time/details",
-        rankImg: true, 
-        trailer: "https://fixupx.com/PPlusSide/status/2072465697934905435",
-        stream: "https://www.multitwitch.tv/pplusside/pplusside2/isu_smash"
-      },
-      {
-        name: "0mega Con 2026",
-        date: "11/7/26",
-        location: "Mexicali, Baja California, Mexico",
-        description: "After the end of an era, Omega Con will take the lost projects in this new adventure in Mexicali, Baja California",
-        imageUrl: "https://images.start.gg/images/tournament/242007/image-178d206ae4cf36ab087b25c838e62252-optimized.png",
-        link: "https://www.start.gg/tournament/0mega-con-2026/details",
-        rankImg: false, 
-        trailer: "",
-        stream: ""
-      },
-      {
-        name: "One More Game II: Run it Back",
-        date: "11/21/26 - 11/22/26",
-        location: "Seattle, Washington, USA",
-        description: "ONE MORE GAME IS BACK",
-        imageUrl: "https://images.start.gg/images/tournament/891540/image-7c60d7daf97a01a0033384b0c0b5b556.png",
-        link: "https://www.start.gg/tournament/one-more-game-ii-run-it-back/details",
-        rankImg: true, 
-        trailer: "https://www.youtube.com/watch?v=1SJVYnyYT5A",
-        stream: "https://twitch.tv/pplusside"
-      },
-      {
-        name: "Plus House 7",
-        date: "11/21/26",
-        location: "Springfield, Missouri, USA",
-        description: "18+ event! Alcohol and weed may be present",
-        imageUrl: "https://images.start.gg/images/tournament/956385/image-e5541534e0e6bf8f571d2fbcef9d09c5-optimized.png",
-        link: "https://www.start.gg/tournament/plus-house-7/details ",
-        rankImg: false, 
-        trailer: "",
-        stream: "https://www.twitch.tv/plus_house"
-      },
-      {
-        name: "Get Outplayed 10",
-        date: "12/6/26",
-        location: "Peoria, Illinois, USA",
-        description: "Get Outplayed 10 is here. On December 6th, your favorite GRV regional returns for its Tenth installment at Bradley University.",
-        imageUrl: "https://images.start.gg/images/tournament/963563/image-97024f93458d8229cdacce4c518b293c-optimized.png",
-        link: "https://www.start.gg/tournament/get-outplayed-10/details",
-        rankImg: false, 
-        trailer: "",
-        stream: ""
-      },
-      {
         name: "Game 5: A Pittsburgh Project Plus and Rivals 2 Arcadian - $100 Pot Bonus!",
         date: "12/13/26",
         location: "Pittsburgh, Pennsylvania, USA",
@@ -195,12 +129,56 @@ const eventsData = [
         stream: "https://www.twitch.tv/pghprojectm"
       },
       {
+        name: "Final Warning: Holiday Episode",
+        date: "12/19/26",
+        location: "South Portland, Maine, USA",
+        description: "Welcome to our holiday celebration tournament!",
+        imageUrl: "https://images.start.gg/images/tournament/973509/image-c6296b4de73079431723752ded8a3301-optimized.png",
+        link: "https://www.start.gg/tournament/final-warning-holiday-episode/details",
+        rankImg: false, 
+        trailer: "",
+        stream: ""
+      },
+      {
+        name: "Condo of Blood 8: 8litzmas",
+        date: "1/2/27",
+        location: "Mississauga, Ontario, Canada",
+        description: "Condo of Blood is an Ontario Project Plus and Rivals of Aether 2 regional hosted directly beside the Port Credit GO station. This accessible recurring tournament series will feature top Ontario talent and is designed fully around our shared love of these platform fighters.",
+        imageUrl: "https://images.start.gg/images/tournament/979827/image-c9813ea022e0704c26913d56a7461a45-optimized.png",
+        link: "https://www.start.gg/tournament/condo-of-blood-8-8litzmas/details",
+        rankImg: false, 
+        trailer: "",
+        stream: ""
+      },
+      {
+        name: "Enchanted: On Ice",
+        date: "1/23/27",
+        location: "Herriman, Utah, USA",
+        description: "Join us for an Enchanted day of Smash, this time, on ice! The world may have frozen over after the holidays, but the heat of battle still remains at Enchanted Events Center for our second tournament!",
+        imageUrl: "https://images.start.gg/images/tournament/975193/image-249130fdea9fefe48f2815d670b5d809-optimized.jpg",
+        link: "https://www.start.gg/tournament/enchanted-on-ice/details",
+        rankImg: false, 
+        trailer: "",
+        stream: ""
+      },
+      {
         name: "CHERRYBOMB 2",
         date: "1/30/27",
         location: "Austin, Texas, USA",
         description: "An Austin regional tournament featuring RR Melee Singles, Melee Doubles, RR P+ Singles, and a Melee Redemption bracket, and 64 Remix Singles.",
         imageUrl: "https://images.start.gg/images/tournament/950263/image-5f1916705bd8eb6bc5050f202e6887c7-optimized.jpg",
         link: "https://www.start.gg/tournament/cherrybomb-2/details",
+        rankImg: false, 
+        trailer: "",
+        stream: ""
+      },
+      {
+        name: "The Big Dipper",
+        date: "1/30/27",
+        location: "Pomona, California, USA",
+        description: "Located in the legendary hall where EVO 2003 and 2004, Super Smash Sundays, The Bigger Balc and The Even Bigger Balc, were all held!!!! ",
+        imageUrl: "https://images.start.gg/images/tournament/968289/image-decb9a98b6711666646713cba66ce4ff-optimized.png",
+        link: "https://www.start.gg/tournament/the-big-dipper/details",
         rankImg: false, 
         trailer: "",
         stream: ""
