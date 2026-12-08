@@ -111,6 +111,45 @@ function createPastEventElement(eventData) {
 const eventData = [
 
   {
+    eventTitle: "One More Game II: Run it Back",
+    imageUrl: "https://images.start.gg/images/tournament/891540/image-7c60d7daf97a01a0033384b0c0b5b556.png",
+    eventUrl: "https://www.start.gg/tournament/one-more-game-ii-run-it-back/details",
+    date: "November 21-22 2026",
+    location: "Seattle, Washington, USA",
+    entrants: 91,
+    first: "Salt",
+    second: "Ryzuul",
+    third: "Blue",
+    vodsUrl: "https://www.youtube.com/playlist?list=PLUQkFeBQX1QQ",
+    hideRankImage: false
+  },
+  {
+    eventTitle: "Tussle Thru Time",
+    imageUrl: "https://images.start.gg/images/tournament/900443/image-ec0bb81bd43806b5d548de3a8e25365b.png",
+    eventUrl: "https://www.start.gg/tournament/tussle-thru-time/details",
+    date: "November 7-8 2026",
+    location: "Normal, Illinois, USA",
+    entrants: 144,
+    first: "The Doctor",
+    second: "Ryzuul",
+    third: "Salt",
+    vodsUrl: "https://www.youtube.com/playlist?list=PLdPdr1lsv5KI",
+    hideRankImage: false
+  },
+  {
+    eventTitle: "Wave Land 2026",
+    imageUrl: "https://images.start.gg/images/tournament/905005/image-b92310b9b0599b4067ec868f195266c6.jpg",
+    eventUrl: "https://www.start.gg/tournament/wave-land-2026/details",
+    date: "November 6-8 2026",
+    location: "Preston, VIC, Australia",
+    entrants: 35,
+    first: "Tyler",
+    second: "DD",
+    third: "Fashoomp",
+    vodsUrl: "https://www.youtube.com/playlist?list=PLUgZEkm_P8gI",
+    hideRankImage: true
+  },
+  {
     eventTitle: "Best Of XII The VIth",
     imageUrl: "https://images.start.gg/images/tournament/956764/image-6e182475f1cb680dc4f2a2491f394b4b-optimized.png",
     eventUrl: "https://www.start.gg/tournament/best-of-xii-the-vith/details",

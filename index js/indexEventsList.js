@@ -118,50 +118,6 @@ eventName.appendChild(location);
 const eventsData = [
 
       {
-        name: "Wave Land 2026",
-        date: "11/6/26 - 11/8/26",
-        location: "Preston, VIC, Australia",
-        description: "PLEASE be respectful of the venue as we want to be able to host tournaments again so please show respect to both the staff as well as the public.",
-        imageUrl: "https://images.start.gg/images/tournament/905005/image-b92310b9b0599b4067ec868f195266c6.jpg",
-        link: "https://www.start.gg/tournament/wave-land-2026/details",
-        rankImg: false, 
-        trailer: "",
-        stream: ""
-      },
-      {
-        name: "Tussle Thru Time",
-        date: "11/7/26 - 11/8/26",
-        location: "Normal, Illinois, USA",
-        description: "The Tussle Series Returns, now with TWO DAYS! Singles, Doubles, and more... From the teams at Plus Side, BloNo Smash and CherryNASB, the next installment in the Tussle Series is here...",
-        imageUrl: "https://images.start.gg/images/tournament/900443/image-ec0bb81bd43806b5d548de3a8e25365b.png",
-        link: "https://www.start.gg/tournament/tussle-thru-time/details",
-        rankImg: true, 
-        trailer: "https://fixupx.com/PPlusSide/status/2072465697934905435",
-        stream: "https://www.multitwitch.tv/pplusside/pplusside2/isu_smash"
-      },
-      {
-        name: "One More Game II: Run it Back",
-        date: "11/21/26 - 11/22/26",
-        location: "Seattle, Washington, USA",
-        description: "ONE MORE GAME IS BACK",
-        imageUrl: "https://images.start.gg/images/tournament/891540/image-7c60d7daf97a01a0033384b0c0b5b556.png",
-        link: "https://www.start.gg/tournament/one-more-game-ii-run-it-back/details",
-        rankImg: true, 
-        trailer: "https://www.youtube.com/watch?v=1SJVYnyYT5A",
-        stream: "https://twitch.tv/pplusside"
-      },
-      {
-        name: "Plus House 7",
-        date: "11/21/26",
-        location: "Springfield, Missouri, USA",
-        description: "18+ event! Alcohol and weed may be present",
-        imageUrl: "https://images.start.gg/images/tournament/956385/image-e5541534e0e6bf8f571d2fbcef9d09c5-optimized.png",
-        link: "https://www.start.gg/tournament/plus-house-7/details ",
-        rankImg: false, 
-        trailer: "",
-        stream: "https://www.twitch.tv/plus_house"
-      },
-      {
         name: "Get Outplayed 10",
         date: "12/6/26",
         location: "Peoria, Illinois, USA",
