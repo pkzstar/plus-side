@@ -129,12 +129,56 @@ const eventsData = [
         stream: "https://www.twitch.tv/pghprojectm"
       },
       {
+        name: "Final Warning: Holiday Episode",
+        date: "12/19/26",
+        location: "South Portland, Maine, USA",
+        description: "Welcome to our holiday celebration tournament!",
+        imageUrl: "https://images.start.gg/images/tournament/973509/image-c6296b4de73079431723752ded8a3301-optimized.png",
+        link: "https://www.start.gg/tournament/final-warning-holiday-episode/details",
+        rankImg: false, 
+        trailer: "",
+        stream: ""
+      },
+      {
+        name: "Condo of Blood 8: 8litzmas",
+        date: "1/2/27",
+        location: "Mississauga, Ontario, Canada",
+        description: "Condo of Blood is an Ontario Project Plus and Rivals of Aether 2 regional hosted directly beside the Port Credit GO station. This accessible recurring tournament series will feature top Ontario talent and is designed fully around our shared love of these platform fighters.",
+        imageUrl: "https://images.start.gg/images/tournament/979827/image-c9813ea022e0704c26913d56a7461a45-optimized.png",
+        link: "https://www.start.gg/tournament/condo-of-blood-8-8litzmas/details",
+        rankImg: false, 
+        trailer: "",
+        stream: ""
+      },
+      {
+        name: "Enchanted: On Ice",
+        date: "1/23/27",
+        location: "Herriman, Utah, USA",
+        description: "Join us for an Enchanted day of Smash, this time, on ice! The world may have frozen over after the holidays, but the heat of battle still remains at Enchanted Events Center for our second tournament!",
+        imageUrl: "https://images.start.gg/images/tournament/975193/image-249130fdea9fefe48f2815d670b5d809-optimized.jpg",
+        link: "https://www.start.gg/tournament/enchanted-on-ice/details",
+        rankImg: false, 
+        trailer: "",
+        stream: ""
+      },
+      {
         name: "CHERRYBOMB 2",
         date: "1/30/27",
         location: "Austin, Texas, USA",
         description: "An Austin regional tournament featuring RR Melee Singles, Melee Doubles, RR P+ Singles, and a Melee Redemption bracket, and 64 Remix Singles.",
         imageUrl: "https://images.start.gg/images/tournament/950263/image-5f1916705bd8eb6bc5050f202e6887c7-optimized.jpg",
         link: "https://www.start.gg/tournament/cherrybomb-2/details",
+        rankImg: false, 
+        trailer: "",
+        stream: ""
+      },
+      {
+        name: "The Big Dipper",
+        date: "1/30/27",
+        location: "Pomona, California, USA",
+        description: "Located in the legendary hall where EVO 2003 and 2004, Super Smash Sundays, The Bigger Balc and The Even Bigger Balc, were all held!!!! ",
+        imageUrl: "https://images.start.gg/images/tournament/968289/image-decb9a98b6711666646713cba66ce4ff-optimized.png",
+        link: "https://www.start.gg/tournament/the-big-dipper/details",
         rankImg: false, 
         trailer: "",
         stream: ""

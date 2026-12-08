@@ -8183,21 +8183,109 @@ function showCalendar(month, year) {
         link.appendChild(image);
         cell.appendChild(link);
 
-        // Cherrybomb 2
-        } else if (month === 0 && (date === 30) && year === 2027) {    
+        // FW:HE
+        } else if (month === 11 && (date === 19) && year === 2026) {    
         // Example link with image
         let link = document.createElement("a");
-        link.href = "https://www.start.gg/tournament/cherrybomb-2/details";
+        link.href = "https://www.start.gg/tournament/final-warning-holiday-episode/details";
         link.target = "_blank";
     
         let image = document.createElement("img");
-        image.src = "https://images.start.gg/images/tournament/950263/image-5f1916705bd8eb6bc5050f202e6887c7-optimized.jpg";
+        image.src = "https://images.start.gg/images/tournament/973509/image-c6296b4de73079431723752ded8a3301-optimized.png";
     
         image.classList.add("calendarImg");
     
     
         link.appendChild(image);
         cell.appendChild(link);
+
+        // Condo of Blood 8: 8litzmas 
+        } else if (month === 0 && (date === 2) && year === 2027) {    
+        // Example link with image
+        let link = document.createElement("a");
+        link.href = "https://www.start.gg/tournament/condo-of-blood-8-8litzmas/details";
+        link.target = "_blank";
+    
+        let image = document.createElement("img");
+        image.src = "https://images.start.gg/images/tournament/979827/image-c9813ea022e0704c26913d56a7461a45-optimized.png";
+    
+        image.classList.add("calendarImg");
+
+        // Enchanted: On Ice
+        } else if (month === 0 && (date === 23) && year === 2027) {    
+        // Example link with image
+        let link = document.createElement("a");
+        link.href = "https://www.start.gg/tournament/enchanted-on-ice/details";
+        link.target = "_blank";
+    
+        let image = document.createElement("img");
+        image.src = "https://images.start.gg/images/tournament/975193/image-249130fdea9fefe48f2815d670b5d809-optimized.jpg";
+    
+        image.classList.add("calendarImg");
+    
+    
+        link.appendChild(image);
+        cell.appendChild(link);
+
+        // Cherrybomb 2
+        } else if (month === 0 && (date === 30) && year === 2027) {    
+        const events = [
+            {   
+                link: "https://www.start.gg/tournament/cherrybomb-2/details",
+                imageSrc: "https://images.start.gg/images/tournament/950263/image-5f1916705bd8eb6bc5050f202e6887c7-optimized.jpg"
+                
+            },
+            {
+                link: "https://www.start.gg/tournament/the-big-dipper/details",
+                imageSrc: "https://images.start.gg/images/tournament/968289/image-decb9a98b6711666646713cba66ce4ff-optimized.png"
+            }
+    
+        ];
+        let currentIndex = 0; // Initialize current index
+    
+        let link = document.createElement("a");
+        link.target = "_blank";
+    
+        let image = document.createElement("img");
+    
+        image.classList.add("calendarImg");
+    
+        link.appendChild(image);
+        cell.appendChild(link);
+    
+        // Function to fade in/out the image and link
+        function fadeInOut(element) {
+            let opacity = 0;
+            let increasing = true;
+            let interval = setInterval(function() {
+                if (increasing) {
+                    opacity += 0.05;
+                } else {
+                    opacity -= 0.05;
+                }
+                element.style.opacity = opacity;
+                if (opacity >= 1) {
+                    increasing = false;
+                    setTimeout(() => {
+                        increasing = true;
+                        updateLinkAndImage(); // Update link and image after fully visible
+                    }, 2000); // Image and link will be fully visible for 2 seconds before fading out
+                } else if (opacity <= 0) {
+                    clearInterval(interval);
+                    fadeInOut(element); // Restart the fading animation
+                }
+            }, 100); // Adjust the timing as needed
+        }
+    
+        // Function to update the link and image
+        function updateLinkAndImage() {
+            link.href = events[currentIndex].link;
+            image.src = events[currentIndex].imageSrc;
+            currentIndex = (currentIndex + 1) % events.length; // Move to the next event, looping back to the beginning if necessary
+        }
+    
+        updateLinkAndImage(); // Initially update link and image
+        fadeInOut(image); // Start fade-in/out animation // Start cycling events
 
         // Docked and Loaded 5
         } else if (month === 1 && (date === 19 || date === 20 || date === 21) && year === 2027) {    
