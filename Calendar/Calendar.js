@@ -7902,7 +7902,7 @@ function showCalendar(month, year) {
         link.appendChild(image);
         cell.appendChild(link);
 
-        // TTT Day 1 + Wave Land 2026 Day 2 + Omega Con
+        // TTT Day 1 + Wave Land 2026 Day 2
         } else if (month === 10 && (date === 7) && year === 2026) {    
         const events = [
             {   
@@ -7913,10 +7913,6 @@ function showCalendar(month, year) {
             {
                 link: "https://www.start.gg/tournament/wave-land-2026/details",
                 imageSrc: "https://images.start.gg/images/tournament/905005/image-b92310b9b0599b4067ec868f195266c6.jpg"
-            },
-            {
-                link: "https://www.start.gg/tournament/0mega-con-2026/details",
-                imageSrc: "https://images.start.gg/images/tournament/242007/image-178d206ae4cf36ab087b25c838e62252-optimized.png"
             }
     
         ];

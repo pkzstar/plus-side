@@ -140,17 +140,6 @@ const eventsData = [
         stream: "https://www.multitwitch.tv/pplusside/pplusside2/isu_smash"
       },
       {
-        name: "0mega Con 2026",
-        date: "11/7/26",
-        location: "Mexicali, Baja California, Mexico",
-        description: "After the end of an era, Omega Con will take the lost projects in this new adventure in Mexicali, Baja California",
-        imageUrl: "https://images.start.gg/images/tournament/242007/image-178d206ae4cf36ab087b25c838e62252-optimized.png",
-        link: "https://www.start.gg/tournament/0mega-con-2026/details",
-        rankImg: false, 
-        trailer: "",
-        stream: ""
-      },
-      {
         name: "One More Game II: Run it Back",
         date: "11/21/26 - 11/22/26",
         location: "Seattle, Washington, USA",
