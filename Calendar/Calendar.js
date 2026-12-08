@@ -8039,7 +8039,7 @@ function showCalendar(month, year) {
         link.appendChild(image);
         cell.appendChild(link);
 
-        // OMG 2 Day 1 + Plus House 7
+        // OMG 2 Day 1 + Plus House 7 + PH7
         } else if (month === 10 && (date === 21) && year === 2026) { 
         const events = [
             {   
@@ -8050,6 +8050,10 @@ function showCalendar(month, year) {
             {
                 link: "https://www.start.gg/tournament/plus-house-7/details",
                 imageSrc: "https://images.start.gg/images/tournament/956385/image-e5541534e0e6bf8f571d2fbcef9d09c5-optimized.png"
+            },
+            {
+                link: "https://www.start.gg/tournament/pico-plus-26/details",
+                imageSrc: "https://images.start.gg/images/tournament/974394/image-4f891d2d0b00cd0ab4d9ff6b5389af40-optimized.png"
             }
     
         ];
@@ -8108,6 +8112,38 @@ function showCalendar(month, year) {
     
         let image = document.createElement("img");
         image.src = "https://images.start.gg/images/tournament/891540/image-7c60d7daf97a01a0033384b0c0b5b556.png";
+    
+        image.classList.add("calendarImg");
+    
+    
+        link.appendChild(image);
+        cell.appendChild(link);
+
+        // GC25
+        } else if (month === 10 && (date === 28) && year === 2026) {    
+        // Example link with image
+        let link = document.createElement("a");
+        link.href = "https://www.start.gg/tournament/gecko-cavern-25/details";
+        link.target = "_blank";
+    
+        let image = document.createElement("img");
+        image.src = "https://images.start.gg/images/tournament/974389/image-cd5b3490f0ac35825f965a91fb89cc22-optimized.png";
+    
+        image.classList.add("calendarImg");
+    
+    
+        link.appendChild(image);
+        cell.appendChild(link);
+
+        // GOD4
+        } else if (month === 11 && (date === 5) && year === 2026) {    
+        // Example link with image
+        let link = document.createElement("a");
+        link.href = "https://www.start.gg/tournament/the-good-ol-days-4-a-dirtboy-christmas-special-returns/details";
+        link.target = "_blank";
+    
+        let image = document.createElement("img");
+        image.src = "https://images.start.gg/images/tournament/972308/image-fa2807f5b5fd49cfa846f31c1852c586-optimized.jpg";
     
         image.classList.add("calendarImg");
     

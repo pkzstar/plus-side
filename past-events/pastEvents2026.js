@@ -111,6 +111,71 @@ function createPastEventElement(eventData) {
 const eventData = [
 
   {
+    eventTitle: "Get Outplayed 10",
+    imageUrl: "https://images.start.gg/images/tournament/963563/image-97024f93458d8229cdacce4c518b293c-optimized.png",
+    eventUrl: "https://www.start.gg/tournament/get-outplayed-10/details",
+    date: "December 6 2026",
+    location: "Peoria, Illinois, USA",
+    entrants: 22,
+    first: "ORLY",
+    second: "Star",
+    third: "LIVE",
+    vodsUrl: "",
+    hideRankImage: false
+  },
+  {
+    eventTitle: "The Good Ol' Days 4 - a Dirtboy Christmas Special Returns",
+    imageUrl: "https://images.start.gg/images/tournament/972308/image-fa2807f5b5fd49cfa846f31c1852c586-optimized.jpg",
+    eventUrl: "https://www.start.gg/tournament/the-good-ol-days-4-a-dirtboy-christmas-special-returns/details",
+    date: "December 5 2026",
+    location: "Ionia, Michigan, USA",
+    entrants: 13,
+    first: "Dirtboy",
+    second: "Yuko",
+    third: "Zarked",
+    vodsUrl: "",
+    hideRankImage: true
+  },
+  {
+    eventTitle: "Gecko Cavern 25",
+    imageUrl: "https://images.start.gg/images/tournament/974389/image-cd5b3490f0ac35825f965a91fb89cc22-optimized.png",
+    eventUrl: "https://www.start.gg/tournament/gecko-cavern-25/details",
+    date: "November 28 2026",
+    location: "Burwood, NSW, Australia",
+    entrants: 91,
+    first: "RNGReallyNotGood",
+    second: "Pierce",
+    third: "luxingo",
+    vodsUrl: "https://www.youtube.com/watch?v=P3mhkh4JW7U",
+    hideRankImage: true
+  },
+  {
+    eventTitle: "Pico Plus #26",
+    imageUrl: "https://images.start.gg/images/tournament/974394/image-4f891d2d0b00cd0ab4d9ff6b5389af40-optimized.png",
+    eventUrl: "https://www.start.gg/tournament/pico-plus-26/details",
+    date: "November 21 2026",
+    location: "Pico Rivera, California, USA",
+    entrants: 91,
+    first: "Jonny Sosa",
+    second: "Ducky",
+    third: "OTTO",
+    vodsUrl: "",
+    hideRankImage: true
+  },
+  {
+    eventTitle: "Plus House 7",
+    imageUrl: "https://images.start.gg/images/tournament/956385/image-e5541534e0e6bf8f571d2fbcef9d09c5-optimized.png",
+    eventUrl: "https://www.start.gg/tournament/plus-house-7/details",
+    date: "November 21-22 2026",
+    location: "Seattle, Washington, USA",
+    entrants: 91,
+    first: "bia :3",
+    second: "smckMY@$$l!k3Adrum",
+    third: "max",
+    vodsUrl: "",
+    hideRankImage: true
+  },
+  {
     eventTitle: "One More Game II: Run it Back",
     imageUrl: "https://images.start.gg/images/tournament/891540/image-7c60d7daf97a01a0033384b0c0b5b556.png",
     eventUrl: "https://www.start.gg/tournament/one-more-game-ii-run-it-back/details",

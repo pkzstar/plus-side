@@ -118,17 +118,6 @@ eventName.appendChild(location);
 const eventsData = [
 
       {
-        name: "Get Outplayed 10",
-        date: "12/6/26",
-        location: "Peoria, Illinois, USA",
-        description: "Get Outplayed 10 is here. On December 6th, your favorite GRV regional returns for its Tenth installment at Bradley University.",
-        imageUrl: "https://images.start.gg/images/tournament/963563/image-97024f93458d8229cdacce4c518b293c-optimized.png",
-        link: "https://www.start.gg/tournament/get-outplayed-10/details",
-        rankImg: false, 
-        trailer: "",
-        stream: ""
-      },
-      {
         name: "Game 5: A Pittsburgh Project Plus and Rivals 2 Arcadian - $100 Pot Bonus!",
         date: "12/13/26",
         location: "Pittsburgh, Pennsylvania, USA",
